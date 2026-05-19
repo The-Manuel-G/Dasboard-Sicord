@@ -1,0 +1,51 @@
+{
+  "2026": {
+    "periodo": "Enero - Febrero",
+    "eventosTotales": 923,
+    "incidentesReales": 472,
+    "severidadGlobal": { "alta": 1, "media": 4, "baja": 467 },
+    "estadoGlobal": { "noExitosos": 325, "retenidos": 21, "noRetenidos": 126 },
+    "categorias": [
+      { "cat": "Compromiso de Info.", "total": 183, "noEx": 155, "ret": 4, "noRet": 24 },
+      { "cat": "Robo de Información", "total": 112, "noEx": 74, "ret": 2, "noRet": 36 },
+      { "cat": "Contenido Abusivo", "total": 102, "noEx": 32, "ret": 8, "noRet": 62 },
+      { "cat": "Código Malicioso", "total": 50, "noEx": 39, "ret": 7, "noRet": 4 },
+      { "cat": "Intrusión", "total": 25, "noEx": 25, "ret": 0, "noRet": 0 },
+      { "cat": "Fraude", "total": 0, "noEx": 0, "ret": 0, "noRet": 0 },
+      { "cat": "Disponibilidad", "total": 0, "noEx": 0, "ret": 0, "noRet": 0 }
+    ],
+    "isoAvanze": 100
+  },
+  "2025": {
+    "periodo": "Año Completo",
+    "eventosTotales": 6920,
+    "incidentesReales": 3575,
+    "severidadGlobal": { "alta": 15, "media": 71, "baja": 3489 },
+    "estadoGlobal": { "noExitosos": 2528, "retenidos": 14, "noRetenidos": 1033 },
+    "categorias": [
+      { "cat": "Compromiso de Info.", "total": 1296, "noEx": 1214, "ret": 14, "noRet": 68 },
+      { "cat": "Robo de Información", "total": 1201, "noEx": 695, "ret": 58, "noRet": 448 },
+      { "cat": "Contenido Abusivo", "total": 521, "noEx": 162, "ret": 20, "noRet": 339 },
+      { "cat": "Código Malicioso", "total": 451, "noEx": 381, "ret": 17, "noRet": 53 },
+      { "cat": "Disponibilidad", "total": 57, "noEx": 57, "ret": 0, "noRet": 0 },
+      { "cat": "Intrusión", "total": 30, "noEx": 30, "ret": 0, "noRet": 0 },
+      { "cat": "Fraude", "total": 19, "noEx": 3, "ret": 0, "noRet": 16 }
+    ],
+    "isoAvanze": 100
+  },
+  "2024": {
+    "periodo": "Año Completo",
+    "eventosTotales": 7904,
+    "incidentesReales": 2586,
+    "severidadGlobal": { "alta": 55, "media": 77, "baja": 2454 },
+    "estadoGlobal": { "noExitosos": 1800, "retenidos": 100, "noRetenidos": 686 },
+    "categorias": [
+      { "cat": "Compromiso de Info.", "total": 950, "noEx": 800, "ret": 10, "noRet": 140 },
+      { "cat": "Robo de Información", "total": 850, "noEx": 500, "ret": 40, "noRet": 310 },
+      { "cat": "Código Malicioso", "total": 400, "noEx": 350, "ret": 10, "noRet": 40 },
+      { "cat": "Contenido Abusivo", "total": 300, "noEx": 100, "ret": 10, "noRet": 190 },
+      { "cat": "Otros", "total": 86, "noEx": 50, "ret": 30, "noRet": 6 }
+    ],
+    "isoAvanze": 85
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "version": "1.0",
+  "appId": "51eea07d-18fe-4a54-881c-19c881efea28",
+  "appDisplayName": "Dashboard Corporativo SICORP",
+  "region": "prod",
+  "environmentId": "4a12a550-b09d-e3b2-a74b-252384e10b06",
+  "description": "",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "localAppUrl": "http://localhost:3000",
+  "logoPath": "Default",
+  "connectionReferences": {},
+  "databaseReferences": {}
+}

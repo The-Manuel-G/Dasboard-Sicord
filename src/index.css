@@ -1,0 +1,84 @@
+/* ═══════════════════════════════════════════════════════════════
+   RESET MAESTRO PARA POWER APPS IFRAME
+   Fuerza a la app a llenar completamente el contenedor sin
+   márgenes, biseles ni scroll forzados por Power Apps.
+   ═══════════════════════════════════════════════════════════════ */
+
+/* Tailwind v4: importamos el tema y utilidades sin preflight */
+@import "tailwindcss/theme";
+@import "tailwindcss/utilities";
+
+/* Forzar llenado total del contenedor del iframe */
+html, body, #root {
+  margin: 0 !important;
+  padding: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box !important;
+}
+
+/* Mejora de alta fidelidad visual dentro de iframes */
+body {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light dark;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: crisp-edges;
+}
+
+/* Ocultar barras de scroll globales que Power Apps fuerza */
+::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+  display: none;
+}
+
+/* Clases personalizadas aisladas */
+@layer components {
+  .css-zone a {
+    color: #646cff;
+  }
+  .css-zone a:hover {
+    color: #535bf2;
+  }
+  .css-zone button {
+    border-radius: 8px;
+    border: 1px solid transparent;
+    padding: 0.6em 1.2em;
+    font-size: 1em;
+    font-weight: 500;
+    font-family: inherit;
+    background-color: #1a1a1a;
+    cursor: pointer;
+    transition: border-color 0.25s;
+  }
+  .css-zone button:hover {
+    border-color: #646cff;
+  }
+  .css-zone button:focus,
+  .css-zone button:focus-visible {
+    outline: 4px auto -webkit-focus-ring-color;
+  }
+
+  @media (prefers-color-scheme: light) {
+    .css-zone a:hover {
+      color: #747bff;
+    }
+    .css-zone button {
+      background-color: #f9f9f9;
+    }
+  }
+
+  .logo { height: 3.5rem; }
+  .read-the-docs { color: #6b7280; }
+}

@@ -1,0 +1,30 @@
+{
+  "2025": {
+    "monthlyTotal": [2910, 2538, 2899, 2538, 2881, 2974, 2951, 3403, 3031, 3224, 2455, 2752],
+    "instLabels": ["PN", "DNI", "DNCD", "MP", "MIDE", "PJ", "INDOTEL"],
+    "instValues": [18766, 8724, 2724, 4007, 189, 141, 5],
+    "sla": [99.95, 100.0, 98.79, 99.98, 100.0, 99.53, 99.98, 100.0, 100.0, 98.67, 99.8, 99.73],
+    "urgentLabels": ["PN", "DNI", "DNCD", "MP"],
+    "urgentValues": [242, 145, 84, 7],
+    "urgentMonthly": [64, 14, 18, 11, 41, 16, 87, 65, 47, 71, 20, 24],
+    "urgentInstValues": [242, 145, 84, 7],
+    "totalSolicitudes": 34556,
+    "totalPrevious": 30845,
+    "slaAvg": 99.7,
+    "urgentTotal": 478
+  },
+  "2024": {
+    "monthlyTotal": [2488, 2493, 2207, 2360, 2087, 2316, 2758, 2092, 2780, 3668, 3156, 2440],
+    "instLabels": ["PN", "DNI", "DNCD", "MP", "MIDE", "PJ", "INDOTEL"],
+    "instValues": [15001, 8349, 2640, 4475, 91, 213, 76],
+    "sla": [99.1, 99.4, 98.5, 99.2, 99.8, 99.0, 99.6, 99.3, 99.5, 98.9, 99.7, 99.2],
+    "urgentLabels": ["PN", "DNI", "DNCD", "MP"],
+    "urgentValues": [23, 61, 20, 0],
+    "urgentMonthly": [31, 10, 11, 10, 1, 0, 3, 38, 18, 11, 8, 74],
+    "urgentInstValues": [23, 61, 20, 0],
+    "totalSolicitudes": 30845,
+    "totalPrevious": 27500,
+    "slaAvg": 99.2,
+    "urgentTotal": 215
+  }
+}

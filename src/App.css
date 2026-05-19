@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* App.css mínimo: todo el reset fuerte está en index.css */
+#root {
+  width: 100%;
+  height: 100%;
+}
